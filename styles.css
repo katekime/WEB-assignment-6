@@ -13,11 +13,6 @@ body.light-theme, .highlighted-text.light-theme {
   color: #000000;
 }
 
-button.light-theme {
-  background-color: #000000;
-  color: #fff;
-}
-
 #top-banner {
   background: #111;
   padding: 10px 0;
