@@ -1,7 +1,7 @@
 body {
   margin: 0;
   font-family: 'Inter', Arial, sans-serif;
-  background: linear-gradient(135deg, #0e1632 50%, #1a193f 100%);
+  /* background: linear-gradient(135deg, #0e1632 50%, #1a193f 100%); */
   color: #fff;
   min-height: 100vh;
 }

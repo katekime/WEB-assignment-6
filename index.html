@@ -4,13 +4,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Cinema | Home</title>
-    <link rel="stylesheet" href="./styles.css">
     <link rel="stylesheet" href="./styles1.css">
     <link rel="stylesheet" href="./styles4.css">
-    <script src="./Form.js" defer></script>
+    <link rel="stylesheet" href="./styles.css">
+    <script src="./script/themechange.js" defer></script>
+    <script src="./script/Form.js" defer></script>
     <script src="./script/clock.js" defer></script>
     <script src="./script/translator.js" defer></script>
     <script src="./script/navigation.js" defer></script>
+    <script src="./script/readmore.js" defer></script>
 </head>
 <body>
     <header id="top-banner" class="header-section">
@@ -47,7 +49,7 @@
             </a>
         </li>
         <li>
-            <a href="" class="nav-main__link">
+            <a href="" class="nav-main__link" id="themechange">
                 <img src="./images/4.png" alt="" class="nav-main__img">
             </a>
         </li>
@@ -63,7 +65,13 @@
        <img src="./images/circle.png" alt="" class="circle">
     <div class="hero-content">
       <h1 class="highlighted-text">The Witcher</h1>
-      <p>Geralt of Rivia, a mutated monster-hunter for hire, journeys toward his destiny in a turbulent world where people often prove more wicked than beasts.</p>
+      <p>
+        Geralt of Rivia, a mutated monster-hunter for hire, journeys toward his destiny in a turbulent world where people often prove more wicked than beasts.
+        <span id="more-text" style="display: none;">
+          <br><br>By taking dangerous contracts and befriending mages, Geralt uncovers secrets that threaten the future of entire kingdoms.
+        </span>
+      </p>
+      <button id="read-more-btn" class="btn-secondary">Read More</button>
       <p class="rating">⭐ 4.5 | <span class="imdb">IMDb 8.1</span> | <span class="netflix">Netflix</span></p>
       <div class="hero-buttons">
         <button class="btn-primary">▶ Watch Movie</button>
